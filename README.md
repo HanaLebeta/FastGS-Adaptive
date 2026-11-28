@@ -63,10 +63,10 @@ Mip-NeRF 360, nine-scene means. Baselines as reported in the corresponding publi
 | DashGaussian | 27.73 | .817 | .218 | 2.40 M |
 | FastGS | 27.56 | .797 | .261 | 0.40 M |
 | FastGS-Big | 27.93 | .820 | .216 | 1.15 M |
-| **FastGS-Adaptive** | **28.09** | **.823** | **.211** | 1.58 M |
+| **FastGS-Adaptive** | **28.12** | **.825** | **.205** | 1.93 M |
 
-Deep Blending **30.31** / **.912** / .244 &nbsp;&middot;&nbsp;
-Tanks &amp; Temples **24.49** / **.855** / .180. Eight of nine Mip-NeRF 360 scenes improve.
+Deep Blending **30.17** / **.910** / **.239** &nbsp;&middot;&nbsp;
+Tanks &amp; Temples **24.43** / **.855** / **.170**. Eight of nine Mip-NeRF 360 scenes improve.
 
 ## Setup
 
